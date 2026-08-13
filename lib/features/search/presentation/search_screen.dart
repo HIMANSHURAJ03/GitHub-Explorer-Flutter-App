@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:github_explorer/features/repositories/models/github_user.dart';
+import 'package:github_explorer/features/search/models/github_user.dart';
 import 'package:github_explorer/providers.dart';
 
 class SearchScreen extends ConsumerStatefulWidget {
@@ -66,7 +66,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                     contentPadding: EdgeInsets.zero,
                     leading: const CircleAvatar(
                         backgroundColor: Color(0xFFE8E7FF),
-                        child:  Icon(Icons.history_rounded,
+                        child: Icon(Icons.history_rounded,
                             color: Color(0xFF635BFF))),
                     title: Text(username,
                         style: const TextStyle(fontWeight: FontWeight.w600)),

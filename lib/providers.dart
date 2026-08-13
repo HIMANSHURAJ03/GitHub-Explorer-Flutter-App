@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:github_explorer/features/repositories/data/github_api.dart';
-import 'package:github_explorer/features/repositories/models/github_user.dart';
-import 'package:github_explorer/features/search/models/github_repository.dart';
+import 'package:github_explorer/features/repositories/models/github_repository.dart';
+import 'package:github_explorer/features/search/data/github_api.dart';
+import 'package:github_explorer/features/search/models/github_user.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 final githubApiProvider = Provider<GithubApi>((ref) => GithubApi());

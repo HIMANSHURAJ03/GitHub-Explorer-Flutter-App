@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:github_explorer/features/repositories/presentation/search_screen.dart';
-import 'package:github_explorer/features/search/presentation/repositories_screen.dart';
+import 'package:github_explorer/features/repositories/presentation/repositories_screen.dart';
+import 'package:github_explorer/features/search/presentation/search_screen.dart';
 
 import 'core/theme/app_theme.dart';
 

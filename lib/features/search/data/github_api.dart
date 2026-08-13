@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:github_explorer/features/search/models/github_repository.dart';
+import 'package:github_explorer/features/repositories/models/github_repository.dart';
+
 
 import '../models/github_user.dart';
 

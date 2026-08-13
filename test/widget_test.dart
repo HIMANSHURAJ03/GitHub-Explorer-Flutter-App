@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:github_explorer/features/repositories/models/github_user.dart';
-import 'package:github_explorer/features/search/models/github_repository.dart';
+import 'package:github_explorer/features/repositories/models/github_repository.dart';
+import 'package:github_explorer/features/search/models/github_user.dart';
+
 
 void main() {
   test('GithubUser parses nullable profile fields safely', () {
